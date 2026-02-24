@@ -294,6 +294,5 @@ torchaudio = [
 
 faster-whisper = { url = "https://github.com/SYSTRAN/faster-whisper/archive/refs/heads/master.tar.gz" }
 
-[tool.setuptools]
-# Explicitly tell the builder to ONLY package the 'videotrans' folder
-packages = ["videotrans"]
+[tool.setuptools.packages.find]
+include = ["videotrans*"]
